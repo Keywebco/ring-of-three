@@ -2,7 +2,7 @@
 
 The Ring of Three is a mind-heart deliberation tool: paste any letter and it reads it three ways. Mind reads the logic, Heart reads the feeling, and the Stabilizer braids the two into something reasonable. It is for anyone who wants a check on a message before it goes out — is it emotional, intellectual, or just sarcastic?
 
-**Live:** https://keywebco.github.io/ring-of-three/
+**Live:** https://next-xus.net/ring-of-three/
 
 ## What it does
 
@@ -18,4 +18,4 @@ The Ring of Three is a mind-heart deliberation tool: paste any letter and it rea
 
 ---
 
-Part of the [NextXus Federation](https://keywebco.github.io).
+Part of the [NextXus Federation](https://next-xus.net/).
